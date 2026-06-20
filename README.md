@@ -1,4 +1,4 @@
-# Flutter Boilerplate
+# *Flutter Boilerplate*
 
 My Flutter starter application for projects with a REST backend.
 
